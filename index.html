@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Fire Style</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Fire Style: Great Fireball Jutsu</h1>
+
+
+<!-- Camera Section -->
+<div id="cameraSection">
+
+    <div id="status">
+        Initializing Face Tracking...
+    </div>
+
+    <button id="restartButton">
+        Go Again
+    </button>
+
+    <div id="cameraContainer">
+
+        <!-- Webcam -->
+        <video
+            id="video"
+            autoplay
+            playsinline
+        ></video>
+
+        <!-- Effects Canvas -->
+        <canvas id="canvas"></canvas>
+
+    </div>
+
+</div>
+
+
+<!-- Hand Sign Panel -->
+<div id="signPanel">
+
+    <div id="panelTitle">
+        NEXT HAND SEAL
+    </div>
+
+    <img
+        id="signImage"
+        src="images/snake.png"
+    >
+
+    <div id="signName">
+        Snake Sign
+    </div>
+
+</div>
+
+
+<!-- Notes Panel -->
+<div id="notesPanel">
+
+    <div id="notesTitle">
+        📜 NOTE
+    </div>
+
+    <div id="notesText">
+
+        • Separate both hands before the next sign.
+        <br><br>
+
+        • Perform each hand sign slowly.
+        <br><br>
+
+        • Hold each sign steadily.
+        <br><br>
+
+        • Keep both hands inside the camera frame.
+        <br><br>
+
+        • Face the camera directly.
+        <br><br>
+
+        • Good lighting improves tracking.
+        <br><br>
+
+        • Open your mouth wide to release fire.
+
+    </div>
+
+</div>
+
+
+<!-- ================================= -->
+<!-- MediaPipe FaceMesh -->
+<!-- ================================= -->
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh/face_mesh.js"></script>
+
+
+<!-- ================================= -->
+<!-- MediaPipe Hands -->
+<!-- ================================= -->
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js"></script>
+
+
+<!-- ================================= -->
+<!-- Camera Utils -->
+<!-- ================================= -->
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+
+<!-- ================================= -->
+<!-- Drawing Utils -->
+<!-- ================================= -->
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+
+
+<!-- ================================= -->
+<!-- Project Files
+Order matters!
+================================= -->
+
+<script src="particles.js"></script>
+
+<script src="handTracking.js"></script>
+<script src="sealRecognizer.js"></script>
+<script src="sequenceManager.js"></script>
+
+<script src="faceTracking.js"></script>
+
+<script src="main.js"></script>
+
+</body>
+</html>
